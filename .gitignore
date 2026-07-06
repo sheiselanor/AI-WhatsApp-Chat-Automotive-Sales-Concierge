@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Secrets
+.env
+*.env
+credentials/
+
+# n8n workflow exports (strip credential IDs before committing)
+*.json.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+coverage/
+.nyc_output/
